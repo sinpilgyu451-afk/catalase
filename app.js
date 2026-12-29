@@ -1,4 +1,5 @@
-const CIF_FILE = "catalase.cif";
+const const CIF_FILE = "fold_catalase_model_0.cif";
+
 
 let viewer = null;
 let isSpinning = false;

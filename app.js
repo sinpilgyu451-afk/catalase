@@ -1,4 +1,4 @@
-const const CIF_FILE = "fold_catalase_model_0.cif";
+const CIF_FILE = "fold_catalase_model_0.cif";
 
 
 let viewer = null;
